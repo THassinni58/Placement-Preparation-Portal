@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Test Result</h1>
+
+<h2 id="result"></h2>
+
+<a href="dashboard.html">
+<button>Back To Dashboard</button>
+</a>
+
+</div>
+
+<script>
+document.getElementById("result").innerHTML =
+"Score : " + localStorage.getItem("score") + "/10";
+</script>
+
+</body>
+</html>
